@@ -28,7 +28,7 @@ Characters kept walking **to the right on their own** in every PC game: The Last
 2. **The offset lives inside the controller.** After a full power-off it came back identical. Reading the controller's internal stick calibration showed a left‑X centre of **1522**, while the middle of its own range is **2033**. A previous calibration tool had stored a bad centre.
 3. **A RAM-only re-centring test came first.** Nothing was saved to the controller at that stage. The left stick dropped from **21.7 % to 0.55 %** at rest.
 4. **Then the result was validated with guided tests.** You flick both sticks in 8 directions, release them quickly and slowly, and press **R1** once your thumbs are off, so your own fingers are never counted as drift.
-5. **Only then was the fix saved to the controller**, with one guarded save cycle and a full backup of the original values.
+5. **Only then was the fix saved to the controller**, with one guarded save cycle and a full backup of the original values. After a full power-off, all 12 values read back identical: **the fix stuck**.
 
 > **Takeaway:** some "stick drift" is not worn hardware. It can be a **bad calibration stored in the controller**. Measure before you buy a new controller or crank up deadzones.
 
@@ -43,6 +43,7 @@ Characters kept walking **to the right on their own** in every PC game: The Last
 | Controller resting on the desk | 21.6 % | **0.6 %** | −97 % |
 | 30 s rest after a 3‑minute workout | 19.8 % | **2.8 %** | −86 % |
 | 16 thumb‑off returns (RMS, R1‑confirmed) | 20.3 % | **2.0 %** | −90 % |
+| At rest after the permanent save **and a full power‑off** | 21.6 % | **1.7 %** | −92 % |
 
 All figures come from real USB HID captures at ~250 Hz (`tools/make_figures.py` rebuilds the charts from the captures).
 
