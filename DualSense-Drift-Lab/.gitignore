@@ -1,0 +1,13 @@
+bin/
+captures/*
+!captures/.gitkeep
+backups/*
+!backups/.gitkeep
+profiles/*
+!profiles/.gitkeep
+reports/private/
+*.part
+__pycache__/
+*.pyc
+*.pdb
+third_party/cache/

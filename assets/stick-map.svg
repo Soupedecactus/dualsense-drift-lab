@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-label="Where the left stick settles, before and after">
+<style>
+  .bg{fill:#ffffff}.t1{fill:#191919}.t2{fill:#666666}.grid{stroke:#e4e4e4}.ring{stroke:#c9ced6;fill:none}
+  .before{fill:#f47230}.after{fill:#257de0}.sb{stroke:#f47230}.sa{stroke:#257de0}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1117}.t1{fill:#efefef}.t2{fill:#9c9c9c}.grid{stroke:#2a2f37}.ring{stroke:#3a4250}
+    .before{fill:#e76624}.after{fill:#338ced}.sb{stroke:#e76624}.sa{stroke:#338ced}
+  }
+  text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<rect class="bg" width="820" height="420" rx="12"/>
+<text class="t1" x="28" y="40" font-size="19" font-weight="600">Where the left stick settles when released</text>
+<text class="t2" x="28" y="62" font-size="13">Zoom on the inner 30 % of travel. Big dot: at rest. Small dots: where it settled after each of 16 releases.</text>
+<circle class="ring" cx="215" cy="250" r="140" stroke-width="1.5"/>
+<circle class="ring" cx="215" cy="250" r="46.7" stroke-width="1" opacity="0.6"/>
+<text class="t2" x="218" y="199.3" font-size="10.5">10%</text>
+<circle class="ring" cx="215" cy="250" r="93.3" stroke-width="1" opacity="0.6"/>
+<text class="t2" x="218" y="152.7" font-size="10.5">20%</text>
+<text class="t2" x="218" y="106" font-size="10.5">30%</text>
+<line class="grid" x1="75" y1="250" x2="355" y2="250" stroke-width="1"/>
+<line class="grid" x1="215" y1="110" x2="215" y2="390" stroke-width="1"/>
+<circle class="before" cx="315.7" cy="262.8" r="4" opacity="0.75"/>
+<circle class="before" cx="297.4" cy="262.8" r="4" opacity="0.75"/>
+<circle class="before" cx="304.7" cy="255.5" r="4" opacity="0.75"/>
+<circle class="before" cx="304.7" cy="259.2" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="262.8" r="4" opacity="0.75"/>
+<circle class="before" cx="301.0" cy="262.8" r="4" opacity="0.75"/>
+<circle class="before" cx="301.0" cy="262.8" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="259.2" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="266.5" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="259.2" r="4" opacity="0.75"/>
+<circle class="before" cx="312.0" cy="251.8" r="4" opacity="0.75"/>
+<circle class="before" cx="304.7" cy="270.1" r="4" opacity="0.75"/>
+<circle class="before" cx="304.7" cy="251.8" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="273.8" r="4" opacity="0.75"/>
+<circle class="before" cx="301.0" cy="259.2" r="4" opacity="0.75"/>
+<circle class="before" cx="315.7" cy="262.8" r="4" opacity="0.75"/>
+<circle class="bg" cx="315.7" cy="255.4" r="11"/><circle class="before" cx="315.7" cy="255.4" r="9"/>
+<text class="t1" x="215" y="88" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">BEFORE</text>
+<text class="t2" x="369" y="210" font-size="13">at rest</text>
+<text class="t1" x="369" y="230" font-size="20" font-weight="700">21.6%</text>
+<text class="t2" x="369" y="252" font-size="12.5">LX = 155</text>
+<circle class="ring" cx="605" cy="250" r="140" stroke-width="1.5"/>
+<circle class="ring" cx="605" cy="250" r="46.7" stroke-width="1" opacity="0.6"/>
+<text class="t2" x="608" y="199.3" font-size="10.5">10%</text>
+<circle class="ring" cx="605" cy="250" r="93.3" stroke-width="1" opacity="0.6"/>
+<text class="t2" x="608" y="152.7" font-size="10.5">20%</text>
+<text class="t2" x="608" y="106" font-size="10.5">30%</text>
+<line class="grid" x1="465" y1="250" x2="745" y2="250" stroke-width="1"/>
+<line class="grid" x1="605" y1="110" x2="605" y2="390" stroke-width="1"/>
+<circle class="after" cx="606.8" cy="251.8" r="4" opacity="0.75"/>
+<circle class="after" cx="588.5" cy="251.8" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="251.8" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="251.8" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="255.5" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="262.8" r="4" opacity="0.75"/>
+<circle class="after" cx="595.8" cy="244.5" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="255.5" r="4" opacity="0.75"/>
+<circle class="after" cx="599.5" cy="244.5" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="259.2" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="240.8" r="4" opacity="0.75"/>
+<circle class="after" cx="621.5" cy="259.2" r="4" opacity="0.75"/>
+<circle class="after" cx="610.5" cy="255.5" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="255.5" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="251.8" r="4" opacity="0.75"/>
+<circle class="after" cx="606.8" cy="248.2" r="4" opacity="0.75"/>
+<circle class="bg" cx="606.6" cy="248.2" r="11"/><circle class="after" cx="606.6" cy="248.2" r="9"/>
+<text class="t1" x="605" y="88" font-size="14" font-weight="700" text-anchor="middle" letter-spacing="1.5">AFTER</text>
+<text class="t2" x="759" y="210" font-size="13">at rest</text>
+<text class="t1" x="759" y="230" font-size="20" font-weight="700">0.6%</text>
+<text class="t2" x="759" y="252" font-size="12.5">LX = 128</text>
+</svg>
